@@ -161,6 +161,12 @@
       color: var(--secondary-color);
     }
 
+    .edu-item {
+      display: flex; /* keeps wrapped lines aligned with the text, not the bullet */
+      gap: 0.25rem;
+      margin-bottom: 0.25rem;
+    }
+
     .paper-video {
       display: block;
       width: 100%;
@@ -214,6 +220,14 @@
                         <i class="bi bi-file-earmark-pdf"></i> Curriculum Vitae (PDF)
                     </a>
                 </li>
+            </ul>
+        </div>
+        <div class="col-12 mb-3">
+            <h3 class="fs-6 text-uppercase text-muted mb-3" style="letter-spacing: 1px;">Education</h3>
+            <ul class="list-unstyled mb-0">
+                <li class="edu-item"><i class="bi bi-dot"></i><span>Ph.D. in Economics, The Ohio State University</span></li>
+                <li class="edu-item"><i class="bi bi-dot"></i><span>M.A. in Economics, Seoul National University</span></li>
+                <li class="edu-item"><i class="bi bi-dot"></i><span>B.A. in Economics, College of Liberal Studies, Seoul National University</span></li>
             </ul>
         </div>
     </div>
